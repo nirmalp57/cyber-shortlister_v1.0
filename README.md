@@ -1,5 +1,7 @@
 🛡️ CYBER-SHORTLISTER V1.0
-
+<p align="center">
+  <img src="assets/banner.png" alt="CYBER-SHORTLISTER v1.0 Banner" width="100%" />
+</p>
 Intelligent Cybersecurity Recruitment & CV Screening System
 
 From Hundreds of Resumes to the Right Cybersecurity Talent.
@@ -13,9 +15,12 @@ Unlike conventional resume screening tools, Cyber Shortlister focuses on role-sp
 It also supports separate Full-Time and Internship candidate matching, duplicate resume detection, updated CV tracking, and automated recruitment reporting.
 
 The objective is simple: reduce manual HR screening efforts while making candidate evaluation more structured, consistent, and efficient.
+## Interface Preview
+
 <p align="center">
-  <img src="banner.png" alt="CYBER-SHORTLISTER v1.0 Banner" width="100%" />
+  <img src="assets/interface.png" alt="CYBER-SHORTLISTER v1.0 Interface" width="100%" />
 </p>
+
 
 ⚡ Core Features
 
