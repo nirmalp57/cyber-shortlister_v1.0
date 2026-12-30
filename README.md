@@ -13,6 +13,9 @@ Unlike conventional resume screening tools, Cyber Shortlister focuses on role-sp
 It also supports separate Full-Time and Internship candidate matching, duplicate resume detection, updated CV tracking, and automated recruitment reporting.
 
 The objective is simple: reduce manual HR screening efforts while making candidate evaluation more structured, consistent, and efficient.
+<p align="center">
+  <img src="banner.png" alt="CYBER-SHORTLISTER v1.0 Banner" width="100%" />
+</p>
 
 ⚡ Core Features
 
