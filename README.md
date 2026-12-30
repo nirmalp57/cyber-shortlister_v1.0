@@ -271,3 +271,13 @@ Supported Resume Formats: PDF, DOCX
 ⭐ If you find this project useful, consider giving the repository a star!
 
 #CyberShortlister #HRTech #CybersecurityRecruitment #CVScreening #RecruitmentAutomation #TalentAcquisition #ResumeParser #HRTechnology
+---
+
+<p align="center">
+  If you find this project helpful, you can support my work here:
+</p>
+<p align="center">
+  <a href="https://buymeacoffee.com/nirmalp57" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45" />
+  </a>
+</p>
