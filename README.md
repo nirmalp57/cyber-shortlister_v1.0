@@ -52,3 +52,9 @@ A fast, 100% offline **FastAPI + HTML5** tool built to shortlist cybersecurity r
    uvicorn app:app --reload --port 8000
    ```
 5. Open `http://127.0.0.1:8000` in your browser, click **Upload CV Folder**, and select your folder of `.pdf` / `.docx` resumes.
+
+Support This Project
+
+<p align="center"> If Cyber-Shortlister saves you time during hiring, consider buying me a coffee! ☕ </p>
+
+<p align="center"> <a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank"> <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45" /> </a> </p>
