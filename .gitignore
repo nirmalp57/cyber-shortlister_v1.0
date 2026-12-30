@@ -1,0 +1,13 @@
+# Candidate data - never commit
+uploads/
+output/
+data/
+*.pdf
+*.docx
+*.xlsx
+*.db
+
+# Environment
+venv/
+__pycache__/
+*.pyc

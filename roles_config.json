@@ -1,0 +1,2210 @@
+{
+  "Active Directory & Red Team Researcher": {
+    "description": "Researches and simulates AD attack paths, misconfigurations, privilege escalation, and purple-team detection engineering.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "ad_internals",
+        "label": "AD / Kerberos / LDAP",
+        "terms": [
+          "active directory",
+          "kerberos",
+          "ldap",
+          "delegation",
+          "trust",
+          "domain admin",
+          "golden ticket",
+          "pass the hash",
+          "kerberoasting"
+        ]
+      },
+      {
+        "id": "red_purple_tradecraft",
+        "label": "Red/Purple Teaming & PrivEsc",
+        "terms": [
+          "red team",
+          "purple team",
+          "privilege escalation",
+          "lateral movement",
+          "bloodhound",
+          "powerview",
+          "detection",
+          "adversary"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Active Directory Internals & Misconfigs": 22,
+      "Kerberos & LDAP Abuse": 16,
+      "Privilege Escalation & Lateral Movement": 16,
+      "BloodHound & PowerView": 14,
+      "Purple Team & Detection Engineering": 12,
+      "Windows Hardening & Identity Security": 10,
+      "Playbooks, Runbooks & Lab Documentation": 10
+    },
+    "bonus_indicators": [
+      "oscp",
+      "osep",
+      "crto",
+      "crtp",
+      "crte",
+      "mitre att&ck",
+      "mimikatz",
+      "rubeus",
+      "impacket",
+      "detection rule",
+      "playbook",
+      "runbook",
+      "lab writeup"
+    ],
+    "skill_aliases": {
+      "Active Directory Internals & Misconfigs": [
+        "active directory",
+        "ad internals",
+        "delegation",
+        "trust relationship",
+        "domain controller",
+        "gpo",
+        "acl",
+        "adcs"
+      ],
+      "Kerberos & LDAP Abuse": [
+        "kerberos",
+        "ldap",
+        "kerberoasting",
+        "as-rep roasting",
+        "golden ticket",
+        "silver ticket",
+        "pass the hash",
+        "pass the ticket"
+      ],
+      "Privilege Escalation & Lateral Movement": [
+        "privilege escalation",
+        "privesc",
+        "lateral movement",
+        "pivoting",
+        "winpeas",
+        "linpeas"
+      ],
+      "BloodHound & PowerView": [
+        "bloodhound",
+        "sharphound",
+        "powerview",
+        "adidns",
+        "ldapsearch"
+      ],
+      "Purple Team & Detection Engineering": [
+        "purple team",
+        "detection engineering",
+        "alert validation",
+        "siem",
+        "edr",
+        "mitre att&ck",
+        "threat hunting"
+      ],
+      "Windows Hardening & Identity Security": [
+        "windows hardening",
+        "identity security",
+        "laps",
+        "gmsa",
+        "tiering",
+        "local admin",
+        "credential guard"
+      ],
+      "Playbooks, Runbooks & Lab Documentation": [
+        "playbook",
+        "playbooks",
+        "runbook",
+        "runbooks",
+        "documentation",
+        "remediation",
+        "ioc",
+        "lab writeup"
+      ]
+    }
+  },
+  "AI Automation Developer": {
+    "description": "Builds reliable, observable LLM/agent automation pipelines, API/webhook integrations, and guardrails.",
+    "default_cutoff": 70,
+    "gatekeepers": [
+      {
+        "id": "dev_scripting",
+        "label": "Python / Node & APIs",
+        "terms": [
+          "python",
+          "node",
+          "nodejs",
+          "node.js",
+          "rest api",
+          "api",
+          "webhook",
+          "webhooks",
+          "scripting"
+        ]
+      },
+      {
+        "id": "llm_automation",
+        "label": "LLMs / Agents / Automation",
+        "terms": [
+          "llm",
+          "llms",
+          "agent",
+          "agents",
+          "automation",
+          "prompt engineering",
+          "orchestration",
+          "rpa",
+          "rda",
+          "workflow"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Python / Node & API / Webhook Orchestration": 22,
+      "LLM / Agent Workflows & Prompt Engineering": 22,
+      "Security Guardrails, Safety & Fallback Logic": 16,
+      "Logging, Monitoring & Error Handling": 14,
+      "Bitrix / Excel / Tool Integrations": 12,
+      "Documentation & Versioning": 14
+    },
+    "bonus_indicators": [
+      "langchain",
+      "langgraph",
+      "rag",
+      "queue",
+      "celery",
+      "redis",
+      "serverless",
+      "secrets management",
+      "vault",
+      "iac",
+      "terraform",
+      "docker",
+      "github"
+    ],
+    "skill_aliases": {
+      "Python / Node & API / Webhook Orchestration": [
+        "python",
+        "node",
+        "nodejs",
+        "node.js",
+        "rest api",
+        "api integration",
+        "webhook",
+        "webhooks",
+        "orchestration",
+        "n8n",
+        "make"
+      ],
+      "LLM / Agent Workflows & Prompt Engineering": [
+        "llm",
+        "llms",
+        "agent",
+        "agents",
+        "agentic",
+        "prompt engineering",
+        "langchain",
+        "langgraph",
+        "rag",
+        "automation"
+      ],
+      "Security Guardrails, Safety & Fallback Logic": [
+        "guardrails",
+        "safety",
+        "fallback",
+        "evaluation",
+        "evals",
+        "hallucination",
+        "prompt injection",
+        "security"
+      ],
+      "Logging, Monitoring & Error Handling": [
+        "logging",
+        "monitoring",
+        "observability",
+        "alerting",
+        "error handling",
+        "retry",
+        "metrics",
+        "tracing"
+      ],
+      "Bitrix / Excel / Tool Integrations": [
+        "bitrix",
+        "bitrix24",
+        "excel",
+        "openpyxl",
+        "google sheets",
+        "crm",
+        "rpa",
+        "rda"
+      ],
+      "Documentation & Versioning": [
+        "documentation",
+        "git",
+        "github",
+        "versioning",
+        "version control",
+        "ci/cd"
+      ]
+    }
+  },
+  "Cyber Security Analyst - DFIR": {
+    "description": "Handles incident monitoring/triage, digital forensics, threat hunting, dark web intel, and SIEM/EDR tuning.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "ir_forensics",
+        "label": "Incident Response / Forensics",
+        "terms": [
+          "incident response",
+          "dfir",
+          "forensic",
+          "forensics",
+          "triage",
+          "root cause",
+          "ioc",
+          "threat hunting",
+          "soc"
+        ]
+      },
+      {
+        "id": "siem_edr",
+        "label": "SIEM / EDR / Log Analysis",
+        "terms": [
+          "siem",
+          "splunk",
+          "qradar",
+          "sentinel",
+          "elk",
+          "crowdstrike",
+          "defender",
+          "carbon black",
+          "edr",
+          "xdr",
+          "log analysis"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Incident Triage, Containment & Root Cause": 20,
+      "Digital Forensics, Evidence & Timeline Analysis": 18,
+      "SIEM, EDR/XDR & Log Correlation": 18,
+      "Threat Hunting & MITRE ATT&CK Mapping": 14,
+      "Dark Web & Threat Intelligence": 10,
+      "Incident Reporting, Playbooks & SOPs": 12,
+      "Networking & Windows/Linux Internals": 8
+    },
+    "bonus_indicators": [
+      "gced",
+      "gcia",
+      "gcih",
+      "ceh",
+      "chf",
+      "volatility",
+      "autopsy",
+      "kape",
+      "soar",
+      "aws",
+      "azure",
+      "gcp",
+      "powershell",
+      "malware analysis"
+    ],
+    "skill_aliases": {
+      "Incident Triage, Containment & Root Cause": [
+        "incident response",
+        "triage",
+        "containment",
+        "eradication",
+        "root cause",
+        "rca",
+        "severity",
+        "escalation"
+      ],
+      "Digital Forensics, Evidence & Timeline Analysis": [
+        "forensic",
+        "forensics",
+        "chain of custody",
+        "timeline",
+        "artifact",
+        "disk analysis",
+        "memory analysis",
+        "evidence"
+      ],
+      "SIEM, EDR/XDR & Log Correlation": [
+        "siem",
+        "splunk",
+        "qradar",
+        "sentinel",
+        "elk",
+        "edr",
+        "xdr",
+        "crowdstrike",
+        "defender",
+        "carbon black",
+        "log analysis",
+        "log correlation"
+      ],
+      "Threat Hunting & MITRE ATT&CK Mapping": [
+        "threat hunting",
+        "mitre att&ck",
+        "mitre attack",
+        "ioc",
+        "ioa",
+        "persistence",
+        "detection use case"
+      ],
+      "Dark Web & Threat Intelligence": [
+        "dark web",
+        "threat intelligence",
+        "cti",
+        "leaked credentials",
+        "breach",
+        "telemetry"
+      ],
+      "Incident Reporting, Playbooks & SOPs": [
+        "incident report",
+        "investigation report",
+        "playbook",
+        "sop",
+        "documentation",
+        "remediation"
+      ],
+      "Networking & Windows/Linux Internals": [
+        "networking",
+        "tcp/ip",
+        "windows",
+        "linux",
+        "endpoint",
+        "ndr"
+      ]
+    }
+  },
+  "Developer - MERN Stack with AI/ML": {
+    "description": "Builds secure MERN applications with REST/GraphQL APIs, auth/session controls, CI/CD, and practical AI/ML integration.",
+    "default_cutoff": 70,
+    "gatekeepers": [
+      {
+        "id": "mern_core",
+        "label": "MERN / Web / APIs",
+        "terms": [
+          "react",
+          "node",
+          "nodejs",
+          "node.js",
+          "express",
+          "mongodb",
+          "mern",
+          "rest",
+          "graphql",
+          "api"
+        ]
+      },
+      {
+        "id": "ai_or_sec_sdlc",
+        "label": "AI/ML or Secure SDLC/Auth",
+        "terms": [
+          "ai",
+          "ml",
+          "machine learning",
+          "python",
+          "jwt",
+          "oauth",
+          "owasp",
+          "ci/cd",
+          "secure coding",
+          "sdlc"
+        ]
+      }
+    ],
+    "core_skills": {
+      "MERN Stack (MongoDB, Express, React, Node)": 25,
+      "REST & GraphQL API Development": 15,
+      "Authentication, Authorization & Session Security": 15,
+      "AI / ML Integration (Python)": 15,
+      "Secure SDLC, Code Review & OWASP ASVS": 15,
+      "CI/CD, Containers & Architecture Docs": 15
+    },
+    "bonus_indicators": [
+      "owasp asvs",
+      "jwt",
+      "oauth2",
+      "docker",
+      "kubernetes",
+      "aws",
+      "azure",
+      "mlops",
+      "llm",
+      "github",
+      "ci/cd"
+    ],
+    "skill_aliases": {
+      "MERN Stack (MongoDB, Express, React, Node)": [
+        "mern",
+        "mongodb",
+        "express",
+        "expressjs",
+        "react",
+        "reactjs",
+        "node",
+        "nodejs",
+        "node.js"
+      ],
+      "REST & GraphQL API Development": [
+        "rest api",
+        "restful",
+        "graphql",
+        "api",
+        "validation",
+        "error handling"
+      ],
+      "Authentication, Authorization & Session Security": [
+        "jwt",
+        "oauth",
+        "oauth2",
+        "authentication",
+        "authorization",
+        "authn",
+        "authz",
+        "session management",
+        "rbac"
+      ],
+      "AI / ML Integration (Python)": [
+        "python",
+        "machine learning",
+        "ml",
+        "ai",
+        "classification",
+        "recommendation",
+        "llm",
+        "scikit-learn",
+        "tensorflow",
+        "pytorch"
+      ],
+      "Secure SDLC, Code Review & OWASP ASVS": [
+        "secure coding",
+        "owasp asvs",
+        "owasp",
+        "sdlc",
+        "code review",
+        "input validation",
+        "security"
+      ],
+      "CI/CD, Containers & Architecture Docs": [
+        "ci/cd",
+        "cicd",
+        "docker",
+        "container",
+        "git",
+        "github",
+        "architecture",
+        "documentation"
+      ]
+    }
+  },
+  "Digital Marketing & Sales Executive": {
+    "description": "Owns B2B cybersecurity marketing, demand generation, ABM, RFP/PoC sales cycles, and account retention/upsell.",
+    "default_cutoff": 70,
+    "gatekeepers": [
+      {
+        "id": "marketing_or_sales",
+        "label": "B2B Marketing / Sales",
+        "terms": [
+          "digital marketing",
+          "b2b sales",
+          "business development",
+          "lead generation",
+          "demand generation",
+          "crm",
+          "seo",
+          "sem",
+          "abm",
+          "sales"
+        ]
+      },
+      {
+        "id": "cyber_or_enterprise",
+        "label": "Cybersecurity / Enterprise GTM",
+        "terms": [
+          "cybersecurity",
+          "information security",
+          "vapt",
+          "soc",
+          "compliance",
+          "iso 27001",
+          "rfp",
+          "enterprise",
+          "ciso",
+          "cloud security"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Digital Marketing, SEO/SEM & ABM Campaigns": 20,
+      "B2B Enterprise Sales Cycle, RFP/PoC & Closure": 22,
+      "CRM & Marketing Automation (Salesforce/HubSpot/Zoho)": 14,
+      "Cybersecurity Content, Whitepapers & Thought Leadership": 14,
+      "Cybersecurity Domain & Pre-Sales Positioning": 16,
+      "Account Retention, QBRs, Upsell & Cross-Sell": 14
+    },
+    "bonus_indicators": [
+      "salesforce",
+      "hubspot",
+      "zoho",
+      "semrush",
+      "ahrefs",
+      "google ads",
+      "linkedin ads",
+      "gem portal",
+      "rfp",
+      "rfq",
+      "iso 27001",
+      "soc 2",
+      "security+",
+      "ceh"
+    ],
+    "skill_aliases": {
+      "Digital Marketing, SEO/SEM & ABM Campaigns": [
+        "digital marketing",
+        "seo",
+        "sem",
+        "abm",
+        "account-based marketing",
+        "linkedin ads",
+        "google ads",
+        "demand generation",
+        "lead generation",
+        "webinar"
+      ],
+      "B2B Enterprise Sales Cycle, RFP/PoC & Closure": [
+        "b2b sales",
+        "business development",
+        "enterprise sales",
+        "rfp",
+        "rfq",
+        "poc",
+        "proposal",
+        "negotiation",
+        "deal closure",
+        "revenue",
+        "quota"
+      ],
+      "CRM & Marketing Automation (Salesforce/HubSpot/Zoho)": [
+        "crm",
+        "salesforce",
+        "hubspot",
+        "zoho",
+        "mailchimp",
+        "activecampaign",
+        "marketo",
+        "marketing automation",
+        "google analytics"
+      ],
+      "Cybersecurity Content, Whitepapers & Thought Leadership": [
+        "whitepaper",
+        "whitepapers",
+        "case study",
+        "case studies",
+        "blog",
+        "advisory",
+        "content writing",
+        "thought leadership",
+        "pr"
+      ],
+      "Cybersecurity Domain & Pre-Sales Positioning": [
+        "cybersecurity",
+        "vapt",
+        "soc",
+        "siem",
+        "cloud security",
+        "iso 27001",
+        "soc 2",
+        "gdpr",
+        "hipaa",
+        "pci-dss",
+        "pre-sales",
+        "ciso"
+      ],
+      "Account Retention, QBRs, Upsell & Cross-Sell": [
+        "account management",
+        "retention",
+        "upsell",
+        "cross-sell",
+        "qbr",
+        "renewals",
+        "account growth",
+        "churn"
+      ]
+    }
+  },
+  "Digital Marketing & Sales Intern": {
+    "description": "Supports cybersecurity content/campaigns, prospect research, outbound outreach, CRM updates, and pre-sales learning.",
+    "default_cutoff": 65,
+    "gatekeepers": [
+      {
+        "id": "comms_gtm_interest",
+        "label": "Marketing / Sales / Comms",
+        "terms": [
+          "marketing",
+          "sales",
+          "content",
+          "social media",
+          "outreach",
+          "communication",
+          "writing",
+          "campaign",
+          "crm",
+          "business development"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Security Content Drafting & Simplifying Tech Topics": 20,
+      "LinkedIn/Google Campaigns, SEO & Event Support": 18,
+      "Prospect Research, Outbound Outreach & RFP/Deck Prep": 20,
+      "CRM Hygiene (Salesforce/HubSpot/Zoho) & Metrics": 16,
+      "Written & Verbal Communication / MS & Google Workspace": 14,
+      "Cybersecurity & Compliance Awareness (VAPT/SOC/ISO/GDPR)": 12
+    },
+    "bonus_indicators": [
+      "canva",
+      "google analytics",
+      "mailchimp",
+      "hubspot",
+      "salesforce",
+      "zoho",
+      "iso 27001",
+      "soc 2",
+      "gdpr",
+      "owasp",
+      "vapt",
+      "soc",
+      "ctf"
+    ],
+    "skill_aliases": {
+      "Security Content Drafting & Simplifying Tech Topics": [
+        "content",
+        "blog",
+        "whitepaper",
+        "advisory",
+        "case study",
+        "copywriting",
+        "writing",
+        "technical writing"
+      ],
+      "LinkedIn/Google Campaigns, SEO & Event Support": [
+        "linkedin",
+        "google ads",
+        "seo",
+        "campaign",
+        "webinar",
+        "summit",
+        "event",
+        "social media",
+        "canva"
+      ],
+      "Prospect Research, Outbound Outreach & RFP/Deck Prep": [
+        "outreach",
+        "prospecting",
+        "lead generation",
+        "sales deck",
+        "proposal",
+        "rfp",
+        "rfq",
+        "research",
+        "b2b"
+      ],
+      "CRM Hygiene (Salesforce/HubSpot/Zoho) & Metrics": [
+        "crm",
+        "salesforce",
+        "hubspot",
+        "zoho",
+        "mql",
+        "metrics",
+        "analytics",
+        "reporting",
+        "tracking"
+      ],
+      "Written & Verbal Communication / MS & Google Workspace": [
+        "communication",
+        "written",
+        "verbal",
+        "presentation",
+        "google workspace",
+        "ms office",
+        "excel",
+        "word",
+        "powerpoint"
+      ],
+      "Cybersecurity & Compliance Awareness (VAPT/SOC/ISO/GDPR)": [
+        "cybersecurity",
+        "information security",
+        "vapt",
+        "soc",
+        "siem",
+        "cloud security",
+        "iso 27001",
+        "soc 2",
+        "gdpr",
+        "hipaa",
+        "pci-dss",
+        "phishing",
+        "malware"
+      ]
+    }
+  },
+  "GRC Analyst": {
+    "description": "Supports ISO 27001 ISMS, SoA, risk registers, vendor/access/patch/firewall reviews, CAPA, and audit readiness.",
+    "default_cutoff": 72,
+    "gatekeepers": [
+      {
+        "id": "grc_frameworks",
+        "label": "ISO 27001 / NIST / GRC",
+        "terms": [
+          "iso 27001",
+          "iso27001",
+          "isms",
+          "nist",
+          "soc 2",
+          "grc",
+          "governance",
+          "risk",
+          "compliance",
+          "audit"
+        ]
+      },
+      {
+        "id": "controls_docs",
+        "label": "Policy / Risk / Audit / Controls",
+        "terms": [
+          "policy",
+          "policies",
+          "risk register",
+          "risk assessment",
+          "audit",
+          "soa",
+          "statement of applicability",
+          "capa",
+          "access review",
+          "patch"
+        ]
+      }
+    ],
+    "core_skills": {
+      "ISO 27001 ISMS, SoA & Policy Governance": 22,
+      "Risk Management, Risk Registers & Third-Party Risk": 18,
+      "Internal/External Audits, Evidence & CAPA Tracking": 16,
+      "Access Reviews, Patch & Vulnerability Oversight": 14,
+      "NIST CSF & Indian Regulatory Awareness (DPDPA/SEBI)": 12,
+      "SOC/XDR/DLP/Firewall Awareness & Posture Reporting": 10,
+      "SOPs, Awareness Enablement & Excel/Docs": 8
+    },
+    "bonus_indicators": [
+      "iso 27001 lead implementor",
+      "iso 27001 lead auditor",
+      "cisa",
+      "crisc",
+      "dpdpa",
+      "cscrf",
+      "sebi",
+      "iso 22301",
+      "bcp",
+      "bia",
+      "excel macros"
+    ],
+    "skill_aliases": {
+      "ISO 27001 ISMS, SoA & Policy Governance": [
+        "iso 27001",
+        "iso27001",
+        "isms",
+        "statement of applicability",
+        "soa",
+        "policy",
+        "policies",
+        "governance",
+        "management review",
+        "mrm"
+      ],
+      "Risk Management, Risk Registers & Third-Party Risk": [
+        "risk assessment",
+        "risk management",
+        "risk register",
+        "third-party risk",
+        "third party risk",
+        "tprm",
+        "vendor risk",
+        "asset management",
+        "asset inventory"
+      ],
+      "Internal/External Audits, Evidence & CAPA Tracking": [
+        "audit",
+        "audits",
+        "capa",
+        "corrective and preventive",
+        "evidence",
+        "gap analysis",
+        "compliance",
+        "soc 2"
+      ],
+      "Access Reviews, Patch & Vulnerability Oversight": [
+        "access review",
+        "privileged access",
+        "rbac",
+        "patch management",
+        "patch",
+        "vulnerability management",
+        "backup",
+        "hardening"
+      ],
+      "NIST CSF & Indian Regulatory Awareness (DPDPA/SEBI)": [
+        "nist",
+        "nist csf",
+        "dpdpa",
+        "digital personal data protection",
+        "sebi",
+        "cscrf",
+        "gdpr",
+        "privacy",
+        "pia",
+        "iso 22301"
+      ],
+      "SOC/XDR/DLP/Firewall Awareness & Posture Reporting": [
+        "xdr",
+        "edr",
+        "dlp",
+        "mdm",
+        "firewall",
+        "soc",
+        "security posture",
+        "incident response",
+        "tabletop"
+      ],
+      "SOPs, Awareness Enablement & Excel/Docs": [
+        "sop",
+        "sops",
+        "playbook",
+        "awareness",
+        "training",
+        "excel",
+        "word",
+        "reporting",
+        "documentation"
+      ]
+    }
+  },
+  "IT Compliance and Audit Manager": {
+    "description": "Owns end-to-end regulatory/external/internal audits (SEBI, IRDAI, NSE/BSE, ISO 27001, SOC, ITGC), controls, and CAPA.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "audit_ownership",
+        "label": "Audits / ITGC / Compliance",
+        "terms": [
+          "audit",
+          "audits",
+          "itgc",
+          "it general controls",
+          "compliance",
+          "iso 27001",
+          "soc",
+          "sebi",
+          "irdai",
+          "nse",
+          "bse",
+          "irap"
+        ]
+      },
+      {
+        "id": "controls_capa",
+        "label": "Controls / Risk / CAPA / Evidence",
+        "terms": [
+          "control",
+          "controls",
+          "capa",
+          "evidence",
+          "risk",
+          "governance",
+          "change management",
+          "access management"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Regulatory, External & Internal Audit Ownership": 24,
+      "IT General Controls (ITGC) & Control Design/Testing": 20,
+      "Audit Query Handling, Evidence & CAPA Closure": 18,
+      "IMS / Policy / Standard / Control Mapping": 14,
+      "Cloud (AWS), Networking, IAM & DevOps/CI-CD Alignment": 14,
+      "Executive Risk Reporting & Stakeholder Management": 10
+    },
+    "bonus_indicators": [
+      "sebi",
+      "cscrf",
+      "irdai",
+      "nse",
+      "bse",
+      "irap",
+      "iso 27001 lead auditor",
+      "cisa",
+      "crisc",
+      "aws",
+      "ci/cd",
+      "segregation of duties"
+    ],
+    "skill_aliases": {
+      "Regulatory, External & Internal Audit Ownership": [
+        "audit",
+        "audits",
+        "regulatory audit",
+        "external audit",
+        "internal audit",
+        "sebi",
+        "cscrf",
+        "irdai",
+        "nse",
+        "bse",
+        "iso 27001",
+        "soc",
+        "irap"
+      ],
+      "IT General Controls (ITGC) & Control Design/Testing": [
+        "itgc",
+        "it general controls",
+        "control design",
+        "control testing",
+        "access management",
+        "change management",
+        "backup",
+        "logging and monitoring"
+      ],
+      "Audit Query Handling, Evidence & CAPA Closure": [
+        "capa",
+        "corrective and preventive",
+        "evidence",
+        "audit query",
+        "audit queries",
+        "findings",
+        "remediation",
+        "defensible"
+      ],
+      "IMS / Policy / Standard / Control Mapping": [
+        "information management system",
+        "ims",
+        "isms",
+        "policy",
+        "policies",
+        "standards",
+        "procedures",
+        "control mapping",
+        "audit readiness"
+      ],
+      "Cloud (AWS), Networking, IAM & DevOps/CI-CD Alignment": [
+        "aws",
+        "cloud",
+        "networking",
+        "firewall",
+        "iam",
+        "identity and access",
+        "devops",
+        "ci/cd",
+        "segregation of duties",
+        "incident response"
+      ],
+      "Executive Risk Reporting & Stakeholder Management": [
+        "executive",
+        "residual risk",
+        "risk reporting",
+        "stakeholder",
+        "leadership",
+        "governance"
+      ]
+    }
+  },
+  "IT Engineer - System Troubleshooter": {
+    "description": "Maintains endpoint/network reliability, Windows/Linux/AD/AV-EDR baselines, patching, ticketing, and ops runbooks.",
+    "default_cutoff": 68,
+    "gatekeepers": [
+      {
+        "id": "os_it_ops",
+        "label": "Windows/Linux & IT Support",
+        "terms": [
+          "windows",
+          "linux",
+          "troubleshooting",
+          "ticket",
+          "ticketing",
+          "it support",
+          "system",
+          "endpoint",
+          "helpdesk",
+          "sysadmin"
+        ]
+      },
+      {
+        "id": "net_sec_ops",
+        "label": "Networking / Patch / AV-EDR / AD",
+        "terms": [
+          "tcp/ip",
+          "dns",
+          "dhcp",
+          "networking",
+          "network",
+          "patch",
+          "patching",
+          "antivirus",
+          "av",
+          "edr",
+          "active directory",
+          "jira",
+          "glpi"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Windows & Linux Administration / Troubleshooting": 22,
+      "Networking Fundamentals (TCP/IP, DNS, DHCP)": 16,
+      "Endpoint Security (AV/EDR), Encryption & Hardening": 16,
+      "Patch Management, Asset Inventory & Backup/Change SOPs": 16,
+      "Active Directory Basics & Ticketing (Jira/GLPI/Bitrix)": 14,
+      "Runbooks, Root-Cause Docs & Ops Reporting": 16
+    },
+    "bonus_indicators": [
+      "powershell",
+      "bash",
+      "mdm",
+      "intune",
+      "jira",
+      "glpi",
+      "bitrix",
+      "excel macros",
+      "automation",
+      "active directory"
+    ],
+    "skill_aliases": {
+      "Windows & Linux Administration / Troubleshooting": [
+        "windows",
+        "linux",
+        "troubleshooting",
+        "diagnostics",
+        "root cause",
+        "rootcause",
+        "drivers",
+        "os",
+        "system administration"
+      ],
+      "Networking Fundamentals (TCP/IP, DNS, DHCP)": [
+        "tcp/ip",
+        "dns",
+        "dhcp",
+        "networking",
+        "network",
+        "connectivity",
+        "vpn",
+        "subnet"
+      ],
+      "Endpoint Security (AV/EDR), Encryption & Hardening": [
+        "av",
+        "edr",
+        "antivirus",
+        "endpoint security",
+        "disk encryption",
+        "bitlocker",
+        "least privilege",
+        "hardening",
+        "baseline"
+      ],
+      "Patch Management, Asset Inventory & Backup/Change SOPs": [
+        "patch",
+        "patching",
+        "patch management",
+        "asset inventory",
+        "backup",
+        "change management",
+        "sop",
+        "sops"
+      ],
+      "Active Directory Basics & Ticketing (Jira/GLPI/Bitrix)": [
+        "active directory",
+        "jira",
+        "glpi",
+        "bitrix",
+        "ticketing",
+        "ticket",
+        "itsm"
+      ],
+      "Runbooks, Root-Cause Docs & Ops Reporting": [
+        "runbook",
+        "runbooks",
+        "documentation",
+        "google workspace",
+        "reporting",
+        "handover",
+        "ops report"
+      ]
+    }
+  },
+  "Legal Intern / Analyst": {
+    "description": "Supports contracts/NDAs, corporate & data protection research (GDPR/DPDP), policies, and regulatory/audit responses.",
+    "default_cutoff": 68,
+    "gatekeepers": [
+      {
+        "id": "legal_core",
+        "label": "Contracts / Legal / Compliance",
+        "terms": [
+          "legal",
+          "contract",
+          "contracts",
+          "nda",
+          "agreements",
+          "corporate law",
+          "compliance",
+          "policy",
+          "policies",
+          "data protection",
+          "gdpr",
+          "dpdp"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Contract, NDA & Agreement Drafting / Review": 24,
+      "Corporate Law & Data Protection (GDPR / DPDP)": 22,
+      "Policy, Procedure & Legal Documentation": 20,
+      "Audit & Regulatory Response Support": 14,
+      "Legal Research & Analytical Writing": 12,
+      "MS Office (Word/Excel) & Google Workspace": 8
+    },
+    "bonus_indicators": [
+      "gdpr",
+      "dpdp",
+      "dpdpa",
+      "nda",
+      "msa",
+      "sla",
+      "dpa",
+      "data processing agreement",
+      "risk register",
+      "policy mapping",
+      "audit",
+      "privacy"
+    ],
+    "skill_aliases": {
+      "Contract, NDA & Agreement Drafting / Review": [
+        "contract",
+        "contracts",
+        "nda",
+        "non-disclosure",
+        "agreement",
+        "agreements",
+        "drafting",
+        "contract review",
+        "msa",
+        "dpa"
+      ],
+      "Corporate Law & Data Protection (GDPR / DPDP)": [
+        "corporate law",
+        "data protection",
+        "gdpr",
+        "dpdp",
+        "dpdpa",
+        "privacy",
+        "regulatory",
+        "legal research"
+      ],
+      "Policy, Procedure & Legal Documentation": [
+        "policy",
+        "policies",
+        "procedure",
+        "procedures",
+        "documentation",
+        "version control",
+        "evidence",
+        "governance"
+      ],
+      "Audit & Regulatory Response Support": [
+        "audit",
+        "audits",
+        "regulatory",
+        "compliance",
+        "risk register",
+        "policy mapping"
+      ],
+      "Legal Research & Analytical Writing": [
+        "legal research",
+        "research",
+        "writing",
+        "summarization",
+        "analysis",
+        "communication"
+      ],
+      "MS Office (Word/Excel) & Google Workspace": [
+        "word",
+        "excel",
+        "ms office",
+        "google workspace",
+        "docs",
+        "sheets"
+      ]
+    }
+  },
+  "VAPT Analyst (Web, API, Mobile, Network & Cloud)": {
+    "description": "Conducts hands-on black/gray-box VAPT across Web, API, Android/iOS mobile, internal network, AD, and cloud (AWS/Azure/GCP), plus red/purple teaming and retesting.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "web_api_burp",
+        "label": "Burp Suite & Web/API VAPT",
+        "terms": [
+          "burp suite",
+          "burpsuite",
+          "burp pro",
+          "web application",
+          "api testing",
+          "api pentesting",
+          "vapt",
+          "penetration testing"
+        ]
+      },
+      {
+        "id": "owasp_exploit",
+        "label": "OWASP Top 10 & Manual Exploitation",
+        "terms": [
+          "owasp",
+          "owasp top 10",
+          "sql injection",
+          "sqli",
+          "xss",
+          "idor",
+          "ssrf",
+          "xxe",
+          "ssti",
+          "command injection",
+          "jwt",
+          "csrf"
+        ]
+      },
+      {
+        "id": "infra_net_tools",
+        "label": "Network / Infra / Recon Tools",
+        "terms": [
+          "nmap",
+          "nessus",
+          "nuclei",
+          "metasploit",
+          "crackmapexec",
+          "netexec",
+          "bloodhound",
+          "internal network",
+          "active directory"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Web Application VAPT (Auth, Logic, SQLi, XSS, IDOR, SSRF)": 22,
+      "API Security Testing (REST, GraphQL, JWT, BOLA/IDOR)": 18,
+      "Mobile App Security (Android & iOS / Frida / MobSF)": 14,
+      "Infrastructure, Internal Network & Firewall Pentesting": 14,
+      "Active Directory & Cloud Security (AWS / Azure / GCP)": 14,
+      "Red / Purple Teaming & MITRE ATT&CK": 8,
+      "VAPT Reporting, CVSS Severity & Retesting": 10
+    },
+    "bonus_indicators": [
+      "oscp",
+      "oswe",
+      "crtp",
+      "crto",
+      "ceh",
+      "ewpt",
+      "ewptx",
+      "pnpt",
+      "owasp asvs",
+      "cwe",
+      "frida",
+      "mobsf",
+      "jadx",
+      "apktool",
+      "bloodhound",
+      "crackmapexec",
+      "nuclei",
+      "hack the box",
+      "bug bounty",
+      "cve-"
+    ],
+    "skill_aliases": {
+      "Web Application VAPT (Auth, Logic, SQLi, XSS, IDOR, SSRF)": [
+        "burp suite",
+        "burpsuite",
+        "owasp",
+        "owasp top 10",
+        "sql injection",
+        "sqli",
+        "xss",
+        "idor",
+        "ssrf",
+        "xxe",
+        "ssti",
+        "command injection",
+        "csrf",
+        "business logic",
+        "session fixation"
+      ],
+      "API Security Testing (REST, GraphQL, JWT, BOLA/IDOR)": [
+        "api testing",
+        "api pentesting",
+        "rest api",
+        "graphql",
+        "jwt",
+        "oauth",
+        "mass assignment",
+        "deserialization",
+        "rate limiting",
+        "bola"
+      ],
+      "Mobile App Security (Android & iOS / Frida / MobSF)": [
+        "android",
+        "ios",
+        "apk",
+        "ipa",
+        "mobsf",
+        "frida",
+        "jadx",
+        "apktool",
+        "objection",
+        "ssl pinning",
+        "root detection",
+        "jailbreak",
+        "deep link"
+      ],
+      "Infrastructure, Internal Network & Firewall Pentesting": [
+        "nmap",
+        "nessus",
+        "metasploit",
+        "nuclei",
+        "internal network",
+        "infrastructure",
+        "firewall",
+        "vpn",
+        "network segmentation",
+        "acl",
+        "lateral movement"
+      ],
+      "Active Directory & Cloud Security (AWS / Azure / GCP)": [
+        "active directory",
+        "azure ad",
+        "entra",
+        "bloodhound",
+        "crackmapexec",
+        "netexec",
+        "aws",
+        "azure",
+        "gcp",
+        "iam",
+        "cloud security",
+        "metadata"
+      ],
+      "Red / Purple Teaming & MITRE ATT&CK": [
+        "red team",
+        "purple team",
+        "adversary simulation",
+        "mitre att&ck",
+        "attack chain",
+        "playbook",
+        "detection"
+      ],
+      "VAPT Reporting, CVSS Severity & Retesting": [
+        "vapt report",
+        "pentest report",
+        "cvss",
+        "cwe",
+        "retesting",
+        "remediation",
+        "false positive",
+        "executive summary",
+        "poc"
+      ]
+    }
+  },
+  "Marketing Intern (B2B Cold Calling & Lead Gen)": {
+    "description": "Outbound B2B cold calling, prospect/decision-maker research (CISOs, IT Heads, Founders), discovery call booking, and CRM lead tracking for cybersecurity services.",
+    "default_cutoff": 65,
+    "gatekeepers": [
+      {
+        "id": "outbound_sales_comms",
+        "label": "Outbound Calling / Lead Gen / Comms",
+        "terms": [
+          "cold calling",
+          "cold call",
+          "outbound",
+          "lead generation",
+          "b2b",
+          "sales",
+          "business development",
+          "telecalling",
+          "outreach",
+          "communication",
+          "marketing"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Outbound Cold Calling & B2B Lead Generation": 28,
+      "Prospect & Decision-Maker Research (CISO / IT Head / Founder)": 20,
+      "Lead Qualification & Discovery Call Scheduling": 18,
+      "CRM & Lead Tracking Hygiene (Excel / Sheets / CRM)": 14,
+      "Multi-Channel Follow-Ups (Calls, Email, LinkedIn)": 12,
+      "Cybersecurity / IT Services Interest (VAPT, SOC, Compliance)": 8
+    },
+    "bonus_indicators": [
+      "cold calling",
+      "b2b sales",
+      "linkedin sales navigator",
+      "hubspot",
+      "salesforce",
+      "zoho",
+      "excel",
+      "crm",
+      "vapt",
+      "soc",
+      "cybersecurity",
+      "appointment setting"
+    ],
+    "skill_aliases": {
+      "Outbound Cold Calling & B2B Lead Generation": [
+        "cold calling",
+        "cold call",
+        "outbound",
+        "telecalling",
+        "telesales",
+        "lead generation",
+        "b2b sales",
+        "business development",
+        "prospecting"
+      ],
+      "Prospect & Decision-Maker Research (CISO / IT Head / Founder)": [
+        "prospecting",
+        "market research",
+        "lead research",
+        "ciso",
+        "it head",
+        "decision maker",
+        "target account",
+        "linkedin"
+      ],
+      "Lead Qualification & Discovery Call Scheduling": [
+        "lead qualification",
+        "qualify leads",
+        "discovery call",
+        "appointment setting",
+        "meeting scheduling",
+        "sales funnel",
+        "pipeline",
+        "pitch"
+      ],
+      "CRM & Lead Tracking Hygiene (Excel / Sheets / CRM)": [
+        "crm",
+        "salesforce",
+        "hubspot",
+        "zoho",
+        "excel",
+        "google sheets",
+        "tracker",
+        "follow-up",
+        "follow up",
+        "record"
+      ],
+      "Multi-Channel Follow-Ups (Calls, Email, LinkedIn)": [
+        "email outreach",
+        "linkedin outreach",
+        "follow-up",
+        "follow up",
+        "verbal communication",
+        "interpersonal",
+        "negotiation"
+      ],
+      "Cybersecurity / IT Services Interest (VAPT, SOC, Compliance)": [
+        "cybersecurity",
+        "information security",
+        "vapt",
+        "soc",
+        "compliance",
+        "it services",
+        "saas"
+      ]
+    }
+  },
+  "Privacy Impact Assessment (PIA) Consultant": {
+    "description": "Conducts end-to-end PIAs/DPIAs aligned with ISO/IEC 27701, ISO/IEC 29134, GDPR, and DPDPA, including data flow mapping, privacy risk analysis, and formal PIA reporting.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "pia_privacy_core",
+        "label": "PIA / DPIA & Data Privacy",
+        "terms": [
+          "privacy impact assessment",
+          "pia",
+          "dpia",
+          "data protection impact assessment",
+          "data privacy",
+          "privacy risk",
+          "iso 27701",
+          "iso/iec 27701",
+          "iso 29134",
+          "iso/iec 29134",
+          "gdpr",
+          "dpdpa",
+          "dpdp"
+        ]
+      },
+      {
+        "id": "data_flow_controls",
+        "label": "Data Flow Mapping & Compliance Controls",
+        "terms": [
+          "data flow",
+          "processing activities",
+          "ropa",
+          "privacy policy",
+          "lawful basis",
+          "data subject",
+          "privacy by design",
+          "compliance",
+          "risk mitigation"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Privacy Impact Assessments (PIA / DPIA Execution)": 26,
+      "ISO/IEC 27701 (PIMS) & ISO/IEC 29134 Standards": 22,
+      "Data Flow Mapping, Processing & Retention Analysis": 18,
+      "GDPR, DPDPA & Regulatory Compliance Mapping": 16,
+      "Privacy Risk Mitigation & Technical/Legal Controls": 10,
+      "Formal PIA Reporting & Cross-Functional Stakeholder Alignment": 8
+    },
+    "bonus_indicators": [
+      "cipm",
+      "cipp",
+      "cippe",
+      "cipt",
+      "fip",
+      "iso 27701",
+      "iso 29134",
+      "dpia",
+      "dpdpa",
+      "gdpr",
+      "ropa",
+      "privacy by design",
+      "sebi",
+      "cscrf",
+      "iso 22301"
+    ],
+    "skill_aliases": {
+      "Privacy Impact Assessments (PIA / DPIA Execution)": [
+        "privacy impact assessment",
+        "pia",
+        "dpia",
+        "data protection impact assessment",
+        "privacy risk",
+        "privacy assessment"
+      ],
+      "ISO/IEC 27701 (PIMS) & ISO/IEC 29134 Standards": [
+        "iso 27701",
+        "iso/iec 27701",
+        "pims",
+        "iso 29134",
+        "iso/iec 29134",
+        "iso 27001"
+      ],
+      "Data Flow Mapping, Processing & Retention Analysis": [
+        "data flow",
+        "data flow diagram",
+        "dfd",
+        "processing activities",
+        "ropa",
+        "data mapping",
+        "data transfer",
+        "retention",
+        "disposal",
+        "pii",
+        "personal data"
+      ],
+      "GDPR, DPDPA & Regulatory Compliance Mapping": [
+        "gdpr",
+        "dpdpa",
+        "dpdp",
+        "digital personal data protection",
+        "lawful basis",
+        "data subject rights",
+        "consent",
+        "privacy regulation",
+        "data protection"
+      ],
+      "Privacy Risk Mitigation & Technical/Legal Controls": [
+        "privacy by design",
+        "privacy-by-design",
+        "risk mitigation",
+        "control gap",
+        "vendor risk",
+        "tprm",
+        "safeguards",
+        "anonymization",
+        "pseudonymization"
+      ],
+      "Formal PIA Reporting & Cross-Functional Stakeholder Alignment": [
+        "pia report",
+        "privacy policy",
+        "stakeholder",
+        "legal",
+        "audit",
+        "governance",
+        "documentation"
+      ]
+    }
+  },
+  "Project Manager (Delivery & Systems)": {
+    "description": "Plans, tracks, and delivers cross-functional projects end-to-end using Bitrix workflows, Excel trackers/dashboards, Word templates, risk/change logs, and stakeholder governance.",
+    "default_cutoff": 70,
+    "gatekeepers": [
+      {
+        "id": "pm_core",
+        "label": "Project Management & Delivery",
+        "terms": [
+          "project manager",
+          "project management",
+          "project plan",
+          "milestones",
+          "deliverables",
+          "stakeholder",
+          "scope",
+          "timeline",
+          "pmo",
+          "delivery"
+        ]
+      },
+      {
+        "id": "trackers_tools",
+        "label": "Excel Trackers / Docs / Bitrix / PM Tools",
+        "terms": [
+          "excel",
+          "bitrix",
+          "tracker",
+          "status report",
+          "word",
+          "jira",
+          "asana",
+          "trello",
+          "ms project",
+          "documentation",
+          "risk"
+        ]
+      }
+    ],
+    "core_skills": {
+      "End-to-End Project Planning, Scope & Milestones": 22,
+      "Microsoft Excel Trackers, Formulas & Dashboards": 20,
+      "Task & Workflow Management (Bitrix / Jira / PM Tools)": 18,
+      "Project Documentation, PIDs, MOMs & Change Requests (Word)": 16,
+      "Risk, Issue, Dependency & Escalation Management": 14,
+      "Stakeholder Communication & Follow-Up Discipline": 10
+    },
+    "bonus_indicators": [
+      "bitrix",
+      "bitrix24",
+      "pmp",
+      "prince2",
+      "agile",
+      "scrum",
+      "csm",
+      "excel dashboard",
+      "vlookup",
+      "xlookup",
+      "pivot",
+      "gantt",
+      "pmo"
+    ],
+    "skill_aliases": {
+      "End-to-End Project Planning, Scope & Milestones": [
+        "project planning",
+        "project initiation",
+        "scope",
+        "milestones",
+        "deliverables",
+        "dependencies",
+        "resource allocation",
+        "schedule",
+        "project delivery",
+        "end-to-end"
+      ],
+      "Microsoft Excel Trackers, Formulas & Dashboards": [
+        "excel",
+        "microsoft excel",
+        "tracker",
+        "trackers",
+        "formulas",
+        "dashboard",
+        "dashboards",
+        "pivot",
+        "gantt",
+        "spreadsheet"
+      ],
+      "Task & Workflow Management (Bitrix / Jira / PM Tools)": [
+        "bitrix",
+        "bitrix24",
+        "workflow",
+        "workflows",
+        "task management",
+        "jira",
+        "trello",
+        "asana",
+        "monday",
+        "ms project",
+        "clickup"
+      ],
+      "Project Documentation, PIDs, MOMs & Change Requests (Word)": [
+        "microsoft word",
+        "word",
+        "documentation",
+        "meeting minutes",
+        "mom",
+        "status report",
+        "change request",
+        "closure report",
+        "pid",
+        "version control"
+      ],
+      "Risk, Issue, Dependency & Escalation Management": [
+        "risk management",
+        "issue log",
+        "risk log",
+        "escalation",
+        "blocker",
+        "change management",
+        "mitigation",
+        "governance"
+      ],
+      "Stakeholder Communication & Follow-Up Discipline": [
+        "stakeholder",
+        "follow-up",
+        "follow up",
+        "coordination",
+        "communication",
+        "agenda",
+        "client communication",
+        "cross-functional"
+      ]
+    }
+  },
+  "Reverse Engineering Analyst - Thick Client": {
+    "description": "Disassembles and decompiles Windows thick client applications, analyzes memory/execution flow, reverses custom protocols/crypto, and writes reproducible RE reports.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "re_disassembly",
+        "label": "Reverse Engineering / Disassembly",
+        "terms": [
+          "reverse engineering",
+          "reverse engineer",
+          "disassembly",
+          "decompilation",
+          "decompile",
+          "ghidra",
+          "ida",
+          "ida pro",
+          "x64dbg",
+          "ollydbg",
+          "binary analysis",
+          "thick client"
+        ]
+      },
+      {
+        "id": "windows_internals_analysis",
+        "label": "Windows Internals / Memory / Protocol RE",
+        "terms": [
+          "windows internals",
+          "memory analysis",
+          "assembly",
+          "x86",
+          "x64",
+          "debugging",
+          "debugger",
+          "protocol",
+          "dnspy",
+          "ilspy",
+          "pe file",
+          "exploitability"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Binary Disassembly & Decompilation (IDA / Ghidra / dnSpy)": 25,
+      "Thick Client Application & Logic Analysis": 18,
+      "Memory, Debugging & Execution Flow Analysis (x64dbg/WinDbg)": 18,
+      "Custom Protocol, Crypto & Auth Reverse Engineering": 15,
+      "Windows Internals & Exploitability Assessment": 14,
+      "Structured RE Reporting & Remediation Guidance": 10
+    },
+    "bonus_indicators": [
+      "ghidra",
+      "ida pro",
+      "ida",
+      "x64dbg",
+      "windbg",
+      "dnspy",
+      "ilspy",
+      "frida",
+      "api monitor",
+      "procmon",
+      "fuzzing",
+      "afl",
+      "malware",
+      "c++",
+      "assembly",
+      "osee",
+      "grem"
+    ],
+    "skill_aliases": {
+      "Binary Disassembly & Decompilation (IDA / Ghidra / dnSpy)": [
+        "reverse engineering",
+        "disassembly",
+        "decompilation",
+        "ghidra",
+        "ida",
+        "ida pro",
+        "dnspy",
+        "ilspy",
+        "radare2",
+        "cutter",
+        "binary ninja"
+      ],
+      "Thick Client Application & Logic Analysis": [
+        "thick client",
+        "desktop application",
+        "binary analysis",
+        "static analysis",
+        "dynamic analysis",
+        "pe",
+        "dll",
+        ".net"
+      ],
+      "Memory, Debugging & Execution Flow Analysis (x64dbg/WinDbg)": [
+        "memory analysis",
+        "x64dbg",
+        "x32dbg",
+        "ollydbg",
+        "windbg",
+        "debugging",
+        "debugger",
+        "execution flow",
+        "stack",
+        "heap",
+        "api hooking"
+      ],
+      "Custom Protocol, Crypto & Auth Reverse Engineering": [
+        "protocol",
+        "custom protocol",
+        "encryption",
+        "cryptography",
+        "authentication",
+        "wireshark",
+        "network traffic",
+        "serialization"
+      ],
+      "Windows Internals & Exploitability Assessment": [
+        "windows internals",
+        "win32",
+        "registry",
+        "process",
+        "thread",
+        "exploitability",
+        "buffer overflow",
+        "secure code review",
+        "c++",
+        "assembly",
+        "x86",
+        "x64"
+      ],
+      "Structured RE Reporting & Remediation Guidance": [
+        "re report",
+        "root cause",
+        "remediation",
+        "advisory",
+        "case study",
+        "write-up",
+        "writeup",
+        "documentation",
+        "sandbox"
+      ]
+    }
+  },
+  "Senior GRC Manager (Consulting / Advisory)": {
+    "description": "Provides senior advisory oversight for ISO 27001 ISMS, SoA, enterprise risk, patch/vuln/access governance, XDR/DLP/MDM posture reviews, audits, CAPA sign-off, and CIO/board reporting.",
+    "default_cutoff": 78,
+    "gatekeepers": [
+      {
+        "id": "senior_isms_governance",
+        "label": "ISO 27001 ISMS & Enterprise GRC",
+        "terms": [
+          "iso 27001",
+          "iso27001",
+          "isms",
+          "grc",
+          "information security governance",
+          "soa",
+          "statement of applicability",
+          "vciso",
+          "ciso"
+        ]
+      },
+      {
+        "id": "audit_capa_leadership",
+        "label": "Audit Oversight, Risk & CAPA Governance",
+        "terms": [
+          "audit",
+          "audits",
+          "capa",
+          "risk assessment",
+          "risk management",
+          "management review",
+          "steering committee",
+          "compliance",
+          "tpra",
+          "third-party risk"
+        ]
+      }
+    ],
+    "core_skills": {
+      "ISO 27001 ISMS Strategy, Policies & SoA Validation": 24,
+      "Enterprise Risk Assessment, KRIs & Control Effectiveness": 20,
+      "Internal/External Audit, TPRA & CAPA Sign-Off Governance": 20,
+      "Security Ops & Posture Oversight (Patch, Vuln, Access, XDR/DLP/MDM)": 16,
+      "CIO / Executive Stakeholder & MRM Advisory Communication": 12,
+      "GRC Team Mentorship & Consulting Delivery": 8
+    },
+    "bonus_indicators": [
+      "cissp",
+      "cisa",
+      "cism",
+      "crisc",
+      "iso 27001 lead auditor",
+      "iso 27001 lead implementer",
+      "vciso",
+      "virtual ciso",
+      "consulting",
+      "advisory",
+      "steering committee",
+      "cio",
+      "board"
+    ],
+    "skill_aliases": {
+      "ISO 27001 ISMS Strategy, Policies & SoA Validation": [
+        "iso 27001",
+        "iso27001",
+        "isms",
+        "statement of applicability",
+        "soa",
+        "isms implementation",
+        "isms maturity",
+        "policy",
+        "policies",
+        "governance"
+      ],
+      "Enterprise Risk Assessment, KRIs & Control Effectiveness": [
+        "enterprise risk",
+        "risk assessment",
+        "risk management",
+        "key risk indicator",
+        "kri",
+        "control mapping",
+        "control effectiveness",
+        "risk register"
+      ],
+      "Internal/External Audit, TPRA & CAPA Sign-Off Governance": [
+        "internal audit",
+        "external audit",
+        "audit planning",
+        "audit readiness",
+        "capa",
+        "tpra",
+        "third-party risk",
+        "vendor risk",
+        "regulatory compliance"
+      ],
+      "Security Ops & Posture Oversight (Patch, Vuln, Access, XDR/DLP/MDM)": [
+        "patch management",
+        "vulnerability management",
+        "access control",
+        "privileged access",
+        "asset management",
+        "firewall audit",
+        "xdr",
+        "dlp",
+        "mdm",
+        "security posture"
+      ],
+      "CIO / Executive Stakeholder & MRM Advisory Communication": [
+        "cio",
+        "vciso",
+        "management review",
+        "mrm",
+        "steering committee",
+        "executive",
+        "senior stakeholder",
+        "board",
+        "consulting",
+        "advisory"
+      ],
+      "GRC Team Mentorship & Consulting Delivery": [
+        "mentor",
+        "mentorship",
+        "team lead",
+        "leadership",
+        "grc manager",
+        "program management"
+      ]
+    }
+  },
+  "Threat Hunting & Dark Web Research Analyst - DFIR": {
+    "description": "Executes MITRE ATT&CK threat hunting in SIEM/EDR, conducts OPSEC-safe dark web/Telegram intelligence monitoring, analyzes malware in sandboxes, and produces weekly intel briefs.",
+    "default_cutoff": 75,
+    "gatekeepers": [
+      {
+        "id": "threat_hunt_mitre",
+        "label": "Threat Hunting & MITRE ATT&CK",
+        "terms": [
+          "threat hunting",
+          "threat hunt",
+          "mitre att&ck",
+          "mitre attack",
+          "ioc",
+          "ttp",
+          "siem",
+          "edr",
+          "splunk",
+          "elastic",
+          "crowdstrike",
+          "sentinelone"
+        ]
+      },
+      {
+        "id": "darkweb_malware_dfir",
+        "label": "Dark Web Intel / Malware / DFIR",
+        "terms": [
+          "dark web",
+          "darkweb",
+          "threat intelligence",
+          "osint",
+          "malware",
+          "sandbox",
+          "dfir",
+          "incident response",
+          "forensic",
+          "yara"
+        ]
+      }
+    ],
+    "core_skills": {
+      "Hypothesis-Driven Threat Hunting & MITRE ATT&CK": 22,
+      "SIEM & EDR Log Correlation & Detection Engineering (Splunk/Elastic/CS/S1)": 20,
+      "Dark Web, Telegram & Underground Threat Intelligence (OPSEC/TOR)": 20,
+      "Malware Behavior Analysis, Sandboxing & YARA/IOCs": 16,
+      "DFIR Triage, Chain of Custody & Root-Cause Support": 12,
+      "Weekly Intelligence Briefs, TTP Reports & Python Automation": 10
+    },
+    "bonus_indicators": [
+      "gcfa",
+      "gcih",
+      "gcti",
+      "yara",
+      "tor",
+      "telegram",
+      "dark web",
+      "osint",
+      "splunk",
+      "elastic",
+      "crowdstrike",
+      "sentinelone",
+      "any.run",
+      "cuckoo",
+      "virus total",
+      "virustotal",
+      "tip",
+      "misp",
+      "opencti",
+      "python"
+    ],
+    "skill_aliases": {
+      "Hypothesis-Driven Threat Hunting & MITRE ATT&CK": [
+        "threat hunting",
+        "threat hunt",
+        "hypothesis",
+        "mitre att&ck",
+        "mitre attack",
+        "ttp",
+        "ttps",
+        "persistence",
+        "adversary tradecraft"
+      ],
+      "SIEM & EDR Log Correlation & Detection Engineering (Splunk/Elastic/CS/S1)": [
+        "siem",
+        "splunk",
+        "elastic",
+        "elk",
+        "edr",
+        "crowdstrike",
+        "sentinelone",
+        "detection engineering",
+        "detection rule",
+        "log analysis",
+        "telemetry",
+        "playbook"
+      ],
+      "Dark Web, Telegram & Underground Threat Intelligence (OPSEC/TOR)": [
+        "dark web",
+        "darkweb",
+        "tor",
+        "telegram",
+        "underground",
+        "leak site",
+        "credential sale",
+        "access broker",
+        "threat intelligence",
+        "osint",
+        "opsec"
+      ],
+      "Malware Behavior Analysis, Sandboxing & YARA/IOCs": [
+        "malware",
+        "malware analysis",
+        "sandbox",
+        "sandboxing",
+        "detonate",
+        "yara",
+        "ioc",
+        "ioc enrichment",
+        "infection vector",
+        "payload",
+        "cuckoo",
+        "any.run"
+      ],
+      "DFIR Triage, Chain of Custody & Root-Cause Support": [
+        "dfir",
+        "incident response",
+        "triage",
+        "chain of custody",
+        "evidence preservation",
+        "forensic",
+        "root cause",
+        "post-incident",
+        "timeline"
+      ],
+      "Weekly Intelligence Briefs, TTP Reports & Python Automation": [
+        "intelligence report",
+        "intel brief",
+        "threat actor",
+        "python",
+        "automation",
+        "misp",
+        "opencti",
+        "threat intelligence platform",
+        "documentation"
+      ]
+    }
+  }
+}
